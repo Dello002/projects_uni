@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="pnField" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gui.controller.MainMenuController">
+   <children>
+      <ImageView fx:id="imgVwField" fitHeight="400.0" fitWidth="600.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" smooth="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+
+      </ImageView>
+      <BorderPane prefHeight="400.0" prefWidth="600.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <center>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Button fx:id="btnLoad" minHeight="100.0" mnemonicParsing="false" onAction="#btnLoadOnClick" prefWidth="100.0" style="-fx-background-radius: 40; -fx-background-color: #C6C02E;" text="Spiel Laden" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                     <effect>
+                        <DropShadow height="52.15" radius="17.7875" spread="0.37">
+                           <color>
+                              <Color red="0.6282824277877808" green="0.6399999856948853" blue="0.6272000074386597" opacity="0.44999998807907104" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                  </Button>
+                  <Button fx:id="btnNewGame" mnemonicParsing="false" onAction="#btnNewGameOnClick" prefHeight="100.0" prefWidth="100.0" style="-fx-background-radius: 40; -fx-background-color: #C6C02E;" text="Neues Spiel" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                     <effect>
+                        <DropShadow height="52.15" radius="17.7875" spread="0.37">
+                           <color>
+                              <Color red="0.6282824277877808" green="0.6399999856948853" blue="0.6272000074386597" opacity="0.44999998807907104" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                  </Button>
+                  <Button fx:id="btnTutorial" mnemonicParsing="false" onAction="#btnTutorialOnClick" prefHeight="100.0" prefWidth="100.0" style="-fx-background-radius: 40; -fx-background-color: #C6C02E;" text="Spielanleitung" textFill="WHITE">
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                     <effect>
+                        <DropShadow height="52.15" radius="17.7875" spread="0.37">
+                           <color>
+                              <Color red="0.6282824277877808" green="0.6399999856948853" blue="0.6272000074386597" opacity="0.44999998807907104" />
+                           </color>
+                        </DropShadow>
+                     </effect>
+                  </Button>
+               </children>
+            </HBox>
+         </center>
+         <top>
+            <Text fill="#c58643" strokeType="OUTSIDE" strokeWidth="0.0" text="Piraten Kapern" textAlignment="CENTER" BorderPane.alignment="CENTER">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="41.0" />
+               </font>
+            </Text>
+         </top></BorderPane>
+   </children>
+</AnchorPane>

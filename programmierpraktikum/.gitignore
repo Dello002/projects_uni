@@ -1,0 +1,12 @@
+# Covers JetBrains IDE IntelliJ
+# Reference: https://intellij-support.jetbrains.com/hc/en-us/articles/206544839
+
+# Compiled stuff
+out/
+target/
+
+# Maven-project with JavaFX should exclude module files, 
+# since they will be recreated and may curse churn. 
+
+.idea/
+*.iml

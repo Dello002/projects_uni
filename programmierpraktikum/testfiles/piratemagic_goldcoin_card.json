@@ -1,0 +1,13 @@
+{
+  "currPlayer": 1,
+  "players": [
+    { "name": "Dello", "points": 4000 },
+    { "name": "Hooky", "points": 500 },
+    { "name": "Blackbeard", "points": -6000 }
+  ],
+  "deck": [
+    2, 1, 0, 0, 1, 1, 10, 4, 8, 9, 3, 6, 0, 8, 5, 9, 10, 4, 10, 0, 10, 3, 4, 7,
+    2, 3, 8, 4, 1, 7, 2, 6, 2, 5, 3
+  ],
+  "castsOfDice": [[1, 1, 1, 1, 1, 1, 1, 1]]
+}

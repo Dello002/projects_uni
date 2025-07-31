@@ -1,0 +1,16 @@
+{
+  "currPlayer": 1,
+  "players": [
+    { "name": "Jack Sparrow", "points": 200 },
+    { "name": "Hooky", "points": 0 },
+    { "name": "Blackbeard", "points": 0 }
+  ],
+  "deck": [
+    10, 1, 0, 0, 1, 1, 10, 4, 8, 2, 3, 6, 0, 8, 5, 9, 10, 4, 9, 0, 10, 3, 4, 7,
+    2, 3, 8, 4, 1, 7, 2, 6, 2, 5, 3
+  ],
+  "castsOfDice": [
+    [5, 5, 5, 5, 4, 5, 0, 1],
+    [1, 1, 1, 1, 1, 1, 1, 1]
+  ]
+}
